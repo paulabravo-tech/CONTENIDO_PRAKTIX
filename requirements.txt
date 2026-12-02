@@ -1,2 +1,4 @@
-requests
 google-genai
+requests
+gspread
+google-auth

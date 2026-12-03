@@ -90,6 +90,19 @@
       "tipo": "educativa",
       "tema": "Automatizar es como tener un ayudante que hace por ti lo repetitivo (y lo que NO es)",
       "gancho": "¿Te pasas el día respondiendo los mismos mensajes uno por uno?"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "caso",
+      "caso_id": "informes_740",
+      "angulo": "Antes vs. Después",
+      "gancho": "¿Hacer 740 informes a mano o dejárselo a una plantilla inteligente?"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "educativa",
+      "tema": "De usar la IA como Google a usarla como asistente operativo en tu oficina",
+      "gancho": "¿Te pasas las tardes copiando datos de un Excel a otro?"
     }
   ]
 }

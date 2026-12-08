@@ -116,6 +116,19 @@
       "tipo": "educativa",
       "tema": "Cómo recibir el resumen semanal de tu negocio sin pasar horas cruzando tablas en Excel",
       "gancho": "¿Te pasas las tardes cruzando tablas para armar informes?"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tipo": "caso",
+      "caso_id": "formulario_script",
+      "angulo": "Paso a paso",
+      "gancho": "¿Te toma demasiado tiempo armar formularios largos con preguntas que cambian?"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tipo": "educativa",
+      "tema": "Cuatro señales de que pierdes dinero y tiempo persiguiendo pendientes a mano",
+      "gancho": "¿Te pasas el día buscando pendientes en tus notas y chats?"
     }
   ]
 }

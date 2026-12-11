@@ -129,6 +129,19 @@
       "tipo": "educativa",
       "tema": "Cuatro señales de que pierdes dinero y tiempo persiguiendo pendientes a mano",
       "gancho": "¿Te pasas el día buscando pendientes en tus notas y chats?"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tipo": "caso",
+      "caso_id": "correos_500",
+      "angulo": "Paso a paso",
+      "gancho": "¿Te imaginas enviar más de 500 correos distintos sin escribir uno por uno?"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tipo": "educativa",
+      "tema": "Por qué Trello y Notion fallan cuando al equipo le da pereza actualizarlos (y cómo lograr que los compromisos se cumplan por correo)",
+      "gancho": "¿Por qué a tu equipo le da pereza actualizar los tableros de tareas?"
     }
   ]
 }

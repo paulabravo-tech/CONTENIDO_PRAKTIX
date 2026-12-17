@@ -155,6 +155,19 @@
       "tipo": "educativa",
       "tema": "No necesitas cambiar todos tus programas para automatizar: cómo conectar el Excel y el correo que ya usas",
       "gancho": "¿Cansada de comprar programas costosos que nadie en tu oficina termina usando?"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tipo": "caso",
+      "caso_id": "agente_noticias",
+      "angulo": "Mito contra realidad",
+      "gancho": "Seguir la IA a diario toma tiempo y hay demasiado ruido en la oficina."
+    },
+    {
+      "fecha": "2026-12-17",
+      "tipo": "educativa",
+      "tema": "Cuánto le cuesta realmente a tu Mipyme o proyecto dedicar 25 minutos al día a perseguir pendientes",
+      "gancho": "¿Cuánto tiempo pierdes en tu Mipyme buscando pendientes en chats y notas?"
     }
   ]
 }

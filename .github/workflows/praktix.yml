@@ -2,8 +2,9 @@ name: Praktix borradores
 
 on:
   schedule:
-    - cron: "0 13 * * 1,4"   # lunes y jueves, 8:00 a. m. en Bogota
-  workflow_dispatch:
+    # 13:11 UTC = 8:11 a.m. en Colombia (lunes y jueves, separado del de Herramientas IA para no saturar Gemini)
+    - cron: "11 13 * * 1,4"
+  workflow_dispatch:   # permite ejecutarlo a mano desde la pestana Actions
     inputs:
       modo:
         description: "kit (una sola vez), semana o tips"
